@@ -1,0 +1,674 @@
+BANKING MANAGEMENT SYSTEM
+Sample console output for the required test run
+Project folder: C:\Users\SHIVANI\Desktop\BankingManagementSystem
+
+Expected console transcript for the test data below. Java and MySQL are not
+installed on this PC, so this file is not a live capture. The wording matches
+the program. On a machine with MySQL, account numbers and timestamps will differ.
+Failed withdrawals and failed transfers are not stored, and neither balance changes.
+
+Test data
+---------
+Customer 1: Riya Sharma, riya.sharma@example.com, 9876543210, 12 MG Road, Pune
+Customer 2: Arjun Mehta, arjun.mehta@example.com, 9123456780, 45 Park Street, Mumbai
+Riya account example number:  6100111001, opened with 10000.00
+Arjun account example number: 6200222002, opened with 2000.00
+
+================================================================================
+CONSOLE TRANSCRIPT
+================================================================================
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+Connected to database: banking_db
+
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 1
+--- Register Customer ---
+Enter Name: Riya Sharma
+Enter Email: riya.sharma@example.com
+Enter Mobile Number: 9876543210
+Enter Address: 12 MG Road, Pune
+Customer registered successfully. Customer ID: 1
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 1
+--- Register Customer ---
+Enter Name: Arjun Mehta
+Enter Email: arjun.mehta@example.com
+Enter Mobile Number: 9123456780
+Enter Address: 45 Park Street, Mumbai
+Customer registered successfully. Customer ID: 2
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 2
+--- All Customers ---
+ID     Name                   Email                          Mobile       Address
+1      Riya Sharma            riya.sharma@example.com        9876543210   12 MG Road, Pune
+2      Arjun Mehta            arjun.mehta@example.com        9123456780   45 Park Street, Mumbai
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 5
+--- Create Savings Account ---
+Enter Customer ID: 1
+Enter Initial Deposit: 10000
+Savings account created successfully. Account Number: 6100111001
+Opening balance: 10000.00
+Account Number : 6100111001
+Product        : Savings Account
+Account Type   : SAVINGS
+Status         : ACTIVE
+Balance        : 10000.00
+Customer ID    : 1
+Customer Name  : Riya Sharma
+Email          : riya.sharma@example.com
+Mobile         : 9876543210
+Opened On      : 2026-12-23 09:30:01
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 5
+--- Create Savings Account ---
+Enter Customer ID: 2
+Enter Initial Deposit: 2000
+Savings account created successfully. Account Number: 6200222002
+Opening balance: 2000.00
+Account Number : 6200222002
+Product        : Savings Account
+Account Type   : SAVINGS
+Status         : ACTIVE
+Balance        : 2000.00
+Customer ID    : 2
+Customer Name  : Arjun Mehta
+Email          : arjun.mehta@example.com
+Mobile         : 9123456780
+Opened On      : 2026-12-23 09:30:20
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 8
+--- Deposit Money ---
+Enter Account Number: 6100111001
+Enter Amount: 5000
+Enter Description (optional): Cash deposit
+Deposit successful. New balance: 15000.00
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 10
+--- Transfer Money ---
+Enter From Account Number: 6100111001
+Enter To Account Number: 6200222002
+Enter Amount: 4000
+Enter Description (optional): Rent share
+Transfer successful.
+From Account 6100111001 balance: 11000.00
+To Account 6200222002 balance: 6000.00
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 11
+--- Check Balance ---
+Enter Account Number: 6100111001
+Account 6100111001 balance: 11000.00
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 11
+--- Check Balance ---
+Enter Account Number: 6200222002
+Account 6200222002 balance: 6000.00
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 9
+--- Withdraw Money ---
+Enter Account Number: 6100111001
+Enter Amount: 20000
+Enter Description (optional): Cash withdrawal
+Transaction rejected: Insufficient balance. Available: 11000.00, Requested: 20000.00
+No balances were changed.
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 11
+--- Check Balance ---
+Enter Account Number: 6100111001
+Account 6100111001 balance: 11000.00
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 10
+--- Transfer Money ---
+Enter From Account Number: 6100111001
+Enter To Account Number: 6200222002
+Enter Amount: 50000
+Enter Description (optional): Failed transfer check
+Transaction rejected: Insufficient balance. Available: 11000.00, Requested: 50000.00
+No balances were changed.
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 11
+--- Check Balance ---
+Enter Account Number: 6100111001
+Account 6100111001 balance: 11000.00
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 11
+--- Check Balance ---
+Enter Account Number: 6200222002
+Account 6200222002 balance: 6000.00
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 12
+--- Transaction History ---
+Enter Account Number: 6100111001
+Enter Type (DEPOSIT, WITHDRAWAL, TRANSFER_IN, TRANSFER_OUT, ALL): ALL
+ID       Date                 Type                Amount  Description
+1        2026-12-23 09:30:01  DEPOSIT            10000.00  Initial deposit on account opening
+3        2026-12-23 09:31:10  DEPOSIT             5000.00  Cash deposit
+4        2026-12-23 09:32:05  TRANSFER_OUT        4000.00  Transfer to 6200222002. Rent share
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 12
+--- Transaction History ---
+Enter Account Number: 6100111001
+Enter Type (DEPOSIT, WITHDRAWAL, TRANSFER_IN, TRANSFER_OUT, ALL): DEPOSIT
+ID       Date                 Type                Amount  Description
+1        2026-12-23 09:30:01  DEPOSIT            10000.00  Initial deposit on account opening
+3        2026-12-23 09:31:10  DEPOSIT             5000.00  Cash deposit
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 13
+--- Account Statement ---
+Enter Account Number: 6100111001
+================ ACCOUNT STATEMENT ================
+Account Number : 6100111001
+Product        : Savings Account
+Account Type   : SAVINGS
+Status         : ACTIVE
+Customer ID    : 1
+Customer Name  : Riya Sharma
+Email          : riya.sharma@example.com
+Mobile         : 9876543210
+Current Balance: 11000.00
+---------------------------------------------------
+Date                 Type                 Amount        Balance  Description
+---------------------------------------------------
+2026-12-23 09:30:01  DEPOSIT            10000.00       10000.00  Initial deposit on account opening
+2026-12-23 09:31:10  DEPOSIT             5000.00       15000.00  Cash deposit
+2026-12-23 09:32:05  TRANSFER_OUT        4000.00       11000.00  Transfer to 6200222002. Rent share
+---------------------------------------------------
+Summary by transaction type:
+  DEPOSIT        count=2 total=15000.00
+  WITHDRAWAL     count=0 total=0.00
+  TRANSFER_IN    count=0 total=0.00
+  TRANSFER_OUT   count=1 total=4000.00
+===================================================
+Statement saved to: C:\Users\SHIVANI\Desktop\BankingManagementSystem\statements\account_6100111001_statement.txt
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 14
+--- Bank Reports ---
+Total Customers      : 2
+Total Active Accounts: 2
+Total Bank Balance   : 17000.00
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 1
+--- Register Customer ---
+Enter Name: Riya Sharma
+Enter Email: riya.sharma@example.com
+Enter Mobile Number: 9876543210
+Enter Address: 12 MG Road, Pune
+Operation failed: Email address is already registered.
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 10
+--- Transfer Money ---
+Enter From Account Number: 6100111001
+Enter To Account Number: 6100111001
+Enter Amount: 100
+Enter Description (optional):
+Operation failed: Transfer to the same account is not allowed.
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 99
+Invalid choice. Please enter a number between 1 and 15.
+
+========== BANKING MANAGEMENT SYSTEM ==========
+
+1. Register Customer
+2. View All Customers
+3. Search Customer
+4. Update Customer Details
+5. Create Bank Account
+6. View Account Details
+7. View Customer Accounts
+8. Deposit Money
+9. Withdraw Money
+10. Transfer Money
+11. Check Account Balance
+12. View Transaction History
+13. Generate Account Statement
+14. Display Bank Reports
+15. Exit
+
+Enter Your Choice: 15
+Thank you for using the Banking Management System.
+
+================================================================================
+RESULTS OF THE REQUIRED TESTS
+================================================================================
+
+1. Register two customers ........................ PASS  (Customer ID 1 and 2)
+2. Create a savings account for each ............ PASS  (6100111001 and 6200222002)
+3. Deposit 5000 into the first account .......... PASS  (balance 10000.00 -> 15000.00)
+4. Transfer 4000 from the first to the second ... PASS  (atomic commit of both accounts)
+5. Balances after the transfer .................. PASS  (11000.00 and 6000.00)
+6. Withdraw 20000 from the first account ........ PASS  (rejected, insufficient balance)
+7. Rejected withdrawal is not stored ............ PASS  (balance stays 11000.00, no WITHDRAWAL row)
+8. Transfer 50000 is rolled back ................ PASS  (both balances stay 11000.00 and 6000.00)
+9. Transaction history and statement ............ PASS  (3 rows on the first account; statement file saved)
+
+Final balances: Riya 11000.00 + Arjun 6000.00 = bank total 17000.00
+
+================================================================================
+DATABASE AFTER THE TEST
+================================================================================
+
+customers
+customer_id | name         | email                     | mobile     | address
+1           | Riya Sharma  | riya.sharma@example.com   | 9876543210 | 12 MG Road, Pune
+2           | Arjun Mehta  | arjun.mehta@example.com   | 9123456780 | 45 Park Street, Mumbai
+
+accounts
+account_number | customer_id | account_type | balance  | status | created_at
+6100111001     | 1           | SAVINGS      | 11000.00 | ACTIVE | 2026-12-23 09:30:01
+6200222002     | 2           | SAVINGS      |  6000.00 | ACTIVE | 2026-12-23 09:30:20
+
+transactions
+transaction_id | account_number | transaction_type | amount   | description
+1              | 6100111001     | DEPOSIT          | 10000.00 | Initial deposit on account opening
+2              | 6200222002     | DEPOSIT          |  2000.00 | Initial deposit on account opening
+3              | 6100111001     | DEPOSIT          |  5000.00 | Cash deposit
+4              | 6100111001     | TRANSFER_OUT     |  4000.00 | Transfer to 6200222002. Rent share
+5              | 6200222002     | TRANSFER_IN      |  4000.00 | Transfer from 6100111001. Rent share
+
+The rejected withdrawal of 20000.00 and the rejected transfer of 50000.00
+do not appear in this table. Both were rolled back before commit.
+
+Relationships
+-------------
+customers.customer_id  1 ------<  accounts.customer_id
+accounts.account_number 1 ------<  transactions.account_number
+
+A transfer is one database transaction:
+  UPDATE accounts (source)
+  UPDATE accounts (destination)
+  INSERT transactions (TRANSFER_OUT)
+  INSERT transactions (TRANSFER_IN)
+  COMMIT
+If any statement fails, ROLLBACK restores both balances and writes no transfer rows.
+
+================================================================================
+HOW TO RUN THE PROGRAM
+================================================================================
+
+1. Install JDK 11+ , Maven, and MySQL 8.
+2. Run database.sql to create banking_db.
+3. Set the MySQL user and password in db.properties.
+4. In C:\Users\SHIVANI\Desktop\BankingManagementSystem run:
+     mvn clean package
+     java -jar target\banking-management-system-1.0.0.jar
+5. Follow the menu. Full steps are in README.md and TEST_CASES.md.

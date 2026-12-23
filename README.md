@@ -1,5 +1,5 @@
-# Banking-Management-System-Using-Java-JDBC-MySQL
-The **Banking Management System** is a console-based Java project using Core Java, JDBC, and MySQL. It allows users to register customers, create bank accounts, deposit, withdraw, transfer money, check balances, and view transaction history while maintaining secure and consistent database records.
+# Banking Management System
+
 Console application for customer accounts, deposits, withdrawals, and transfers. Data is stored in MySQL. Money movement uses JDBC transactions so a transfer is saved completely or not at all.
 
 ## Architecture
@@ -77,4 +77,3 @@ Registration, customer search and update, savings-account opening, deposit, with
 ## Sample output
 
 See `SAMPLE_CONSOLE_OUTPUT.txt` for a full walk-through of the required test scenario, including the rejected withdrawal and the rejected transfer.
-
